@@ -21,16 +21,16 @@ const revisionResponse = {
   avatar_template: "/letter_avatar_proxy/v4/letter/b/3be4f8/{size}.png",
   edit_reason: null,
   body_changes: {
-    inline: '<div class="inline-diff"><p>Welcome to Discourse!</p</div>',
+    inline: '<div class="inline-diff"><p>Welcome to Syphoon!</p</div>',
     side_by_side:
-      '<div class="revision-content"><p>Welcome to Discourse!</p</div><div class="revision-content"><p>Welcome to Discourse!</p</div>',
+      '<div class="revision-content"><p>Welcome to Syphoon!</p</div><div class="revision-content"><p>Welcome to Syphoon!</p</div>',
     side_by_side_markdown:
-      '<table class="markdown"><tr><td>Welcome to Discourse!</td><td>Welcome to Discourse!</td></tr></table>',
+      '<table class="markdown"><tr><td>Welcome to Syphoon!</td><td>Welcome to Syphoon!</td></tr></table>',
   },
   title_changes: {
-    inline: '<div class="inline-diff"><div>Welcome to Discourse!</div></div>',
+    inline: '<div class="inline-diff"><div>Welcome to Syphoon!</div></div>',
     side_by_side:
-      '<div class="revision-content"><div>Welcome to Discourse!</div></div><div class="revision-content"><div>Welcome to Discourse!</div></div>',
+      '<div class="revision-content"><div>Welcome to Syphoon!</div></div><div class="revision-content"><div>Welcome to Syphoon!</div></div>',
   },
   user_changes: null,
   tags_changes: {

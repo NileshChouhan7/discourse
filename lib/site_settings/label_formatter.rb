@@ -103,7 +103,7 @@ module SiteSettings
       ["openid connect", "OpenID Connect"],
       %w[openai OpenAI],
       %w[opengraph OpenGraph],
-      ["powered by discourse", "Powered by Discourse"],
+      ["powered by syphoon", "Powered by Syphoon"],
       %w[tiktok TikTok],
       %w[tos ToS],
       %w[twitter Twitter],

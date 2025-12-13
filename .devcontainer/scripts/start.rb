@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-puts "👋 Welcome to the Discourse devcontainer! Let's get everything ready..."
+puts "👋 Welcome to the Syphoon devcontainer! Let's get everything ready..."
 
 puts "Setting permissions on volume mounts..."
 system "sudo chown discourse .", exception: true

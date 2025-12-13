@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-describe "Powered by Discourse", type: :system do
+describe "Powered by Syphoon", type: :system do
   it "appears when enabled" do
     SiteSetting.enable_powered_by_discourse = true
 

@@ -332,8 +332,8 @@ export function applyDefaultHandlers(pretender) {
           topics: [
             {
               id: 5,
-              title: "Welcome to Discourse! :wave:",
-              fancy_title: "Welcome to Discourse! :wave:",
+              title: "Welcome to Syphoon! :wave:",
+              fancy_title: "Welcome to Syphoon! :wave:",
               slug: "welcome-to-discourse",
               posts_count: 1,
             },

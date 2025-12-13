@@ -1,5 +1,5 @@
 {
-  "name": "Discourse",
+  "name": "Syphoon",
   "image": "docker.io/discourse/discourse_dev:20250930-0017",
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspace/discourse,type=bind",
   "workspaceFolder": "/workspace/discourse",

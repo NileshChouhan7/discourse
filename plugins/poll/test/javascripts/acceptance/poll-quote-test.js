@@ -215,8 +215,8 @@ acceptance(`Poll quote`, function (needs) {
         suggested_topics: [
           {
             id: 7,
-            title: "Welcome to Discourse",
-            fancy_title: "Welcome to Discourse",
+            title: "Welcome to Syphoon",
+            fancy_title: "Welcome to Syphoon",
             slug: "welcome-to-discourse",
             posts_count: 1,
             reply_count: 0,

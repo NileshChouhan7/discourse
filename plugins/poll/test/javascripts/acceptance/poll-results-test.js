@@ -218,8 +218,8 @@ acceptance("Poll results", function (needs) {
         suggested_topics: [
           {
             id: 7,
-            title: "Welcome to Discourse",
-            fancy_title: "Welcome to Discourse",
+            title: "Welcome to Syphoon",
+            fancy_title: "Welcome to Syphoon",
             slug: "welcome-to-discourse",
             posts_count: 9,
             reply_count: 0,
@@ -322,9 +322,9 @@ acceptance("Poll results", function (needs) {
           {
             id: 131,
             title:
-              "Welcome to Discourse — thanks for starting a new conversation!",
+              "Welcome to Syphoon — thanks for starting a new conversation!",
             fancy_title:
-              "Welcome to Discourse — thanks for starting a new conversation!",
+              "Welcome to Syphoon — thanks for starting a new conversation!",
             slug: "welcome-to-discourse-thanks-for-starting-a-new-conversation",
             posts_count: 1,
             reply_count: 0,
@@ -664,8 +664,8 @@ acceptance("Poll results", function (needs) {
         suggested_topics: [
           {
             id: 7,
-            title: "Welcome to Discourse",
-            fancy_title: "Welcome to Discourse",
+            title: "Welcome to Syphoon",
+            fancy_title: "Welcome to Syphoon",
             slug: "welcome-to-discourse",
             posts_count: 9,
             reply_count: 0,
@@ -768,9 +768,9 @@ acceptance("Poll results", function (needs) {
           {
             id: 131,
             title:
-              "Welcome to Discourse — thanks for starting a new conversation!",
+              "Welcome to Syphoon — thanks for starting a new conversation!",
             fancy_title:
-              "Welcome to Discourse — thanks for starting a new conversation!",
+              "Welcome to Syphoon — thanks for starting a new conversation!",
             slug: "welcome-to-discourse-thanks-for-starting-a-new-conversation",
             posts_count: 1,
             reply_count: 0,
@@ -1428,8 +1428,8 @@ acceptance("Poll results - no voters", function (needs) {
         suggested_topics: [
           {
             id: 7,
-            title: "Welcome to Discourse",
-            fancy_title: "Welcome to Discourse",
+            title: "Welcome to Syphoon",
+            fancy_title: "Welcome to Syphoon",
             slug: "welcome-to-discourse",
             posts_count: 9,
             reply_count: 0,
@@ -1532,9 +1532,9 @@ acceptance("Poll results - no voters", function (needs) {
           {
             id: 131,
             title:
-              "Welcome to Discourse — thanks for starting a new conversation!",
+              "Welcome to Syphoon — thanks for starting a new conversation!",
             fancy_title:
-              "Welcome to Discourse — thanks for starting a new conversation!",
+              "Welcome to Syphoon — thanks for starting a new conversation!",
             slug: "welcome-to-discourse-thanks-for-starting-a-new-conversation",
             posts_count: 1,
             reply_count: 0,
